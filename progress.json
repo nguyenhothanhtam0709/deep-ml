@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:25:41.154Z",
+  "generated_at": "2026-12-16T04:25:51.640Z",
   "items": {
     "math:24": {
       "kind": "math",
@@ -21,7 +21,7 @@
       "url": "https://www.deep-ml.com/problems/944",
       "path": "problems/0944-sliding-window-text-dataset-generator",
       "first_solved_at": "2026-12-16T04:25:40.108Z",
-      "last_pushed_at": "2026-12-16T04:25:40.108Z",
+      "last_pushed_at": "2026-12-16T04:25:50.355Z",
       "language": "python",
       "lines": 17
     }
