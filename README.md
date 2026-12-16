@@ -2,11 +2,17 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**1** solved · 0 problems · 0 labs · 1 math
+**2** solved · 1 problems · 0 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
 [**Browse the interactive portfolio**](https://nguyenhothanhtam0709.github.io/deep-ml/) to replay this filling in over time.
+
+## Problems
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Sliding Window Text Dataset Generator](https://www.deep-ml.com/problems/944) | easy | 2026-12-16 | [solution](problems/0944-sliding-window-text-dataset-generator) |
 
 ## Math
 
