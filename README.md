@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 1 problems · 0 labs · 1 math · 0 intuition
+**3** solved · 2 problems · 0 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Sliding Window Text Dataset Generator](https://www.deep-ml.com/problems/944) | easy | 2026-12-16 | [solution](problems/0944-sliding-window-text-dataset-generator) |
+| [Train a Byte-Level BPE Tokenizer on Raw UTF-8](https://www.deep-ml.com/problems/1928) | medium | 2026-12-16 | [solution](problems/1928-train-a-byte-level-bpe-tokenizer-on-raw-utf-8) |
 
 ## Math
 
